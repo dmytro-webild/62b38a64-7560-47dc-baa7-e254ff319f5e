@@ -122,7 +122,7 @@ export default function LandingPage() {
           features: ["Full Website Design", "Content Strategy", "Advanced SEO Setup", "Speed Optimization"]
         },
         {
-          id: "enterprise",          badge: "$1300 ",          price: "$1300 ",          subtitle: "For ambitious enterprise needs",          buttons: [{ text: "Get a Quote" }],
+          id: "enterprise",          badge: "Pro ",          price: "Pro ",          subtitle: "For ambitious enterprise needs",          buttons: [{ text: "Get a Quote" }],
           features: ["Full Identity Systems", "Enterprise Architecture", "Ongoing Maintenance", "Direct Support"]
         }
       ]}
