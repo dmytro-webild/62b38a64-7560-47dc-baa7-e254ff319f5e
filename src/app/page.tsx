@@ -48,7 +48,7 @@ export default function LandingPage() {
       title="Elevating Brands Through Premium Web Design"
       description="Brightline Web crafts high-converting digital experiences that turn visitors into loyal customers. We blend aesthetics with strategy."
       tag="Crafting Premium Digital Growth"
-      buttons={[{ text: "Get Your Free Strategy", href: "#contact" }]}
+      buttons={[{ text: "Get Your Free Strategy - Contact: brightlinewebsolutions@gmail.com", href: "#contact" }]}
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/3d-cinema-glasses-isolated-white-background_23-2148188109.jpg", imageAlt: "minimalist abstract web design agency" },
         { imageSrc: "http://img.b2bpic.net/free-photo/colorful-light-prisms-effect_23-2148898156.jpg", imageAlt: "minimalist abstract web design agency" }
