@@ -75,7 +75,6 @@ export default function LandingPage() {
       ]}
       title="Our Specialized Digital Services"
       description="We offer end-to-end design solutions designed for performance and brand authority."
-      titleImageClassName="w-full max-h-48 object-cover rounded-lg mb-4"
     />
   </div>
 
