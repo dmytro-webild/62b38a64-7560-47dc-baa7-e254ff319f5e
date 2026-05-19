@@ -99,7 +99,7 @@ export default function LandingPage() {
         {
           id: "starter",          
           badge: "Starter Site",          
-          price: "$699 Setup / $59 per month",          
+          price: "$599 Setup / $49 per month",          
           subtitle: "Essential foundation for your digital presence",          
           buttons: [{ text: "Inquire", onClick: handleInquireClick }],
           features: ["3-page website", "Mobile-friendly design", "Domain connection", "Hosting included", "2 revision rounds", "Monthly hosting, security, and edits"]
