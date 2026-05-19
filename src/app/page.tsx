@@ -102,7 +102,7 @@ export default function LandingPage() {
           price: "$699 Setup / $59 per month",          
           subtitle: "Essential foundation for your digital presence",          
           buttons: [{ text: "Inquire", onClick: handleInquireClick }],
-          features: ["3-page website", "Mobile-friendly design", "Domain connection", "Hosting included", "1 revision round", "Monthly hosting, security, and small edits"]
+          features: ["3-page website", "Mobile-friendly design", "Domain connection", "Hosting included", "2 revision rounds", "Monthly hosting, security, and edits"]
         },
         {
           id: "business",          
